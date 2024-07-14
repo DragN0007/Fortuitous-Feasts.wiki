@@ -2,39 +2,41 @@ This page marks which biome types fruit trees, herbs, bushes, and wild crops can
 
 # Fruit Trees
 
-Orange: Hot
+(“Hot” includes Jungles, Savannahs, Plains, and any modded biome considered “hot” by temperature.)
 
-Grapefruit: Hot
+**Orange**: Hot
 
-Passionfruit: Hot
+**Grapefruit**: Hot
 
-Banana: Hot
+**Passionfruit**: Hot
 
-Avocado: Jungle
+**Banana**: Hot
 
-Lychee: Jungle
+**Avocado**: Jungle
 
-Pomegranate: Jungle
+**Lychee**: Jungle
 
-Mango: Jungle
+**Pomegranate**: Jungle
 
-Coconut: Jungle
+**Mango**: Jungle
 
-Dragonfruit: Jungle
+**Coconut**: Jungle
 
-Kiwi: Plains
+**Dragonfruit**: Jungle
 
-Cherry: Plains
+**Kiwi**: Plains
 
-Pear: Plains
+**Cherry**: Plains
 
-Walnut: Plains
+**Pear**: Plains
 
-Cashew: Plains
+**Walnut**: Plains
 
-Almond: Plains
+**Cashew**: Plains
 
-Olive: Plains
+**Almond**: Plains
+
+**Olive**: Plains
 
 # Herbs
 
