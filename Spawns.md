@@ -2,7 +2,25 @@ This page marks which biome types fruit trees, herbs, bushes, and wild crops can
 
 # Fruit Trees
 
+Orange: Hot
+Grapefruit: Hot
+Passionfruit: Hot
+Banana: Hot
 
+Avocado: Jungle
+Lychee: Jungle
+Pomegranate: Jungle
+Mango: Jungle
+Coconut: Jungle
+Dragonfruit: Jungle
+
+Kiwi: Plains
+Cherry: Plains
+Pear: Plains
+Walnut: Plains
+Cashew: Plains
+Almond: Plains
+Olive: Plains
 
 # Herbs
 
