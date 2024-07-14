@@ -2,10 +2,6 @@ This page marks which biome types fruit trees, herbs, bushes, and wild crops can
 
 # Fruit Trees
 
-(“Hot” includes Jungles, Savannas, Plains, and any other/ modded biome considered “hot” by temperature.)
-
-(“Plains” includes Savannas as well.)
-
 ### **Hot:**
 
 Orange
