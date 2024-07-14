@@ -49,6 +49,13 @@ Olive
 
 # Herbs
 
+**Rosemary:** Plains
+
+**Oregano:** Forest
+
+**Cilantro:** Hot
+
+**Mint:** Cold
 
 
 # Berry Bushes
