@@ -4,6 +4,7 @@ As of Update 1.2, crops can now spawn in the wild!
 Their spawn rate can be changed in the config.
 
 
+# Getting Started
 
 While wandering around the world, you’ll find a large array of wild berries, fruit trees, and herbs. Make sure to pick the berries, as you’ll need them for the next step! Once you have a few wild berries, which spawn in forest and plains biomes, you can craft a Feasts Farmer Crop Barrel. You’ll need at least three of any crop and a barrel to craft it! Place your barrel next to any unemployed Villager to turn them into a Feasts Farmer. You’ll get two beginning trades.
 
