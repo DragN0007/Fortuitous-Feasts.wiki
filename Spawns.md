@@ -56,7 +56,17 @@ Olive
 
 # Berry Bushes
 
+### **Forest:**
 
+Blackberry 
+
+Raspberry 
+
+White Raspberry 
+
+### **Plains:**
+
+Blueberry
 
 # Wild Crops
 
