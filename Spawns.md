@@ -70,3 +70,60 @@ Blueberry
 
 # Wild Crops
 
+### **Hot:**
+
+Bell Pepper
+
+Jalepeño Pepper
+
+Garlic
+
+Ginger
+
+Chili Pepper
+
+Butternut Squash
+
+Cucumber
+
+Cranberry
+
+### **Plains:**
+
+Brussels Sprouts 
+
+Rye
+
+Soybean
+
+Black Bean
+
+Zucchini 
+
+Kidney Bean
+
+Sugar Beet
+
+### **Forest:**
+
+Corn
+
+Celery
+
+Green Bean
+
+Purple Grape
+
+Red Grape
+
+Onion
+
+Peanut
+
+Radish
+
+Strawberry
+
+Tomato
+
+White Grape
