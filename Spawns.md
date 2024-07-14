@@ -6,7 +6,7 @@ This page marks which biome types fruit trees, herbs, bushes, and wild crops can
 
 (“Plains” includes Savannas as well.)
 
-**Hot:**
+### **Hot:**
 
 Orange
 
@@ -16,7 +16,7 @@ Grapefruit
 
 Banana
 
-**Jungle:**
+### **Jungle:**
 
 Avocado
 
@@ -30,7 +30,7 @@ Coconut
 
 Dragonfruit
 
-**Plains:**
+### **Plains:**
 
 Kiwi
 
